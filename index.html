@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An open-source starter library for AI prompts and local models.">
+  <title>Promptroom Starter | AI Library</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top"><a href="/" class="mark"><span class="dot"></span> PROMPTROOM <small>STARTER</small></a><nav aria-label="Main"><a href="#prompts">Prompts</a><a href="#models">Models</a><button type="button" id="theme" aria-label="Switch theme">◐</button></nav></header>
+  <main>
+    <section class="hero"><p class="eyebrow"><span class="dot"></span> OPEN SOURCE · DEMO CATALOG</p><h1>Your ideas.<br><em>Better prompts.</em></h1><p>A portable library for building, researching and running AI locally. Search the sample catalog, estimate model fit and unlock a 24-hour session.</p><div class="actions"><button id="access" class="primary">Get access</button><a href="#prompts" class="plain">Explore library ↓</a></div><p id="status" role="status">Loading session…</p></section>
+    <section id="prompts"><p class="eyebrow">01 / PROMPT LIBRARY</p><h2>Find the right starting point</h2><div class="controls"><label>Search <input id="query" type="search" placeholder="Search title, category or model"></label><label>Category <select id="category"><option>All</option></select></label><button id="saved" aria-pressed="false">Favorites</button><button id="layout" aria-pressed="false">List view</button><button id="export">Export prompts</button></div><div id="cards" class="cards" aria-live="polite"></div></section>
+    <section id="models"><p class="eyebrow">02 / LOCAL MODELS</p><h2>Find your hardware fit</h2><p class="muted">Illustrative models only. This estimator is conservative and does not guarantee runtime compatibility.</p><div class="controls"><label>Device <select id="device"><option value="phone">Phone</option><option value="mac">Mac</option><option value="gpu">GPU</option><option value="cpu">CPU-only</option></select></label><label>Available memory (GB) <input id="memory" type="number" min="1" max="1024" value="8"></label></div><div id="model-list" class="cards"></div></section>
+  </main>
+  <footer><span>Promptroom Starter · Sample data, no production secrets.</span><a id="follow-footer" hidden target="_blank" rel="noopener noreferrer">Follow for updates ↗</a></footer>
+  <dialog id="gate"><form id="unlock"><div class="dialog-title"><h2>Get 24-hour access</h2><button type="button" data-close="gate" aria-label="Close">×</button></div><ol><li><a id="release" target="_blank" rel="noopener noreferrer">Open the current release post ↗</a></li><li>Copy and paste its link below.</li></ol><label>Release post URL<input id="post-url" type="url" required placeholder="https://x.com/…/status/…"></label><button class="primary" type="submit">Unlock for 24 hours</button><p id="error" role="alert"></p><p><a id="follow-dialog" target="_blank" rel="noopener noreferrer" hidden>Optional: follow for updates ↗</a></p><p class="muted">Following, liking or reposting are not required.</p></form></dialog>
+  <dialog id="detail"><div class="dialog-title"><h2 id="detail-title"></h2><button type="button" data-close="detail" aria-label="Close">×</button></div><div id="detail-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body></html>
