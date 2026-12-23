@@ -21,7 +21,7 @@ The repository deliberately contains **six newly written example prompts and thr
 Requires Node.js 22 or newer.
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/artemprokop916-crypto/promptroom-starter.git
 cd promptroom-starter
 cp .env.example .env
 openssl rand -hex 32
